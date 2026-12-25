@@ -1,4 +1,16 @@
 .types .button .color .red {
-  color:"white";
-  
+  color:white;
+  background:linear-gradient(rgba(87, 0, 0, 0.616),rgba(255, 0, 0, 0.637),rgba(255, 92, 92, 0.726));
+    border-color: #80808085;
+}
+.types .button {
+  font-weight:bold;
+  padding: 14px 28px;
+box-shadow: 0 6px 0 #3b237a;
+border-radius: 12px;
+
+}
+.types .button .color{
+border-width: 5px;  
+border-style: solid;
 }
