@@ -14,3 +14,13 @@ border-radius: 12px;
 border-width: 5px;  
 border-style: solid;
 }
+.types.button.color.black {
+  color:white;
+  background:linear-gradient(rgba(0, 0, 0, 0.616),rgba(17, 17, 17, 0.637),rgba(65, 65, 65, 0.726));
+    border-color: #11111185;
+}
+.types.button.color.white {
+  color:rgb(0, 0, 0);
+  background:linear-gradient(rgba(153, 153, 153, 0.616),rgba(182, 182, 182, 0.637),rgba(255, 255, 255, 0.726));
+    border-color: #cccccc85;
+}
