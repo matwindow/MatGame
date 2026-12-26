@@ -24,3 +24,7 @@ border-style: solid;
   background:linear-gradient(rgba(153, 153, 153, 0.616),rgba(182, 182, 182, 0.637),rgba(255, 255, 255, 0.726));
     border-color: #cccccc85;
 }
+.types.button:active {
+  transform: translateY(4px);
+  box-shadow: 0 2px 0 #3b237a;
+}
